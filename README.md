@@ -1,5 +1,7 @@
 # @krbase/ksef-generator
 
+[![npm](https://img.shields.io/npm/v/@krbase/ksef-generator)](https://www.npmjs.com/package/@krbase/ksef-generator)
+
 Server-side PDF rendering of KSeF **FA(3) invoices** and **UPO**, in the official Ministry of Finance layout.
 
 It is a trimmed build of [CIRFMF/ksef-pdf-generator](https://github.com/CIRFMF/ksef-pdf-generator) (MIT). Upstream is
