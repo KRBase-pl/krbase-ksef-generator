@@ -3,6 +3,19 @@
 	"version": "1.1.48",
 	"description": "Server-side PDF rendering of KSeF FA(3) invoices and UPO, trimmed from CIRFMF/ksef-pdf-generator",
 	"license": "MIT",
+	"homepage": "https://krbase.pl",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/KRBase-pl/krbase-ksef-generator.git"
+	},
+	"keywords": [
+		"ksef",
+		"faktura",
+		"FA(3)",
+		"UPO",
+		"pdf",
+		"xml"
+	],
 	"type": "module",
 	"main": "./dist/index.js",
 	"types": "./dist/index.d.ts",
@@ -24,7 +37,8 @@
 		"sync": "bun scripts/sync.ts",
 		"check": "tsc --noEmit",
 		"build": "bun scripts/build.ts",
-		"test": "bun test"
+		"test": "bun test",
+		"prepublishOnly": "bun run check && bun run build && bun test"
 	},
 	"devDependencies": {
 		"@types/bun": "latest",

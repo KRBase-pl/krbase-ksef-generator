@@ -19,11 +19,10 @@ const upoPdf = await renderUpo(upoXml)
 ```
 
 `dist/index.js` is one self-contained ES module: `pdfmake`, its Roboto fonts and the XML parser are inlined, so the
-package has no runtime dependencies. It runs on Node and Bun. `dist/` is committed so that installing from git needs no
-build step:
+package has no runtime dependencies. It runs on Node and Bun.
 
-```json
-"krbase-ksef-generator": "github:<owner>/krbase-ksef-generator#v1.1.48"
+```bash
+bun add krbase-ksef-generator
 ```
 
 On recent Node versions the first import logs one `localStorage is not available` warning. It comes from a browser
@@ -50,7 +49,7 @@ bun run check && bun run build && bun test
 
 `sync` replaces the upstream folders with the new version, deletes every file `src/index.ts` does not reach, and sets
 this package's version and `upstream.commit` in `package.json` to upstream's. The version is printed in the PDF footer.
-`git diff` then shows exactly what changed in the code this package uses. Commit, tag with the new version, and bump
-the tag where the package is installed.
+`git diff` then shows exactly what changed in the code this package uses. Commit, tag with the new version, and run
+`npm publish` – it checks, builds and tests first, so the published `dist/` always matches the source.
 
 Upstream's unit tests are not kept. `test/render.test.ts` renders upstream's sample invoice and UPO from the built file.
