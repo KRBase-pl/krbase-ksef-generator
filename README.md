@@ -1,4 +1,4 @@
-# krbase-ksef-generator
+# @krbase/ksef-generator
 
 Server-side PDF rendering of KSeF **FA(3) invoices** and **UPO**, in the official Ministry of Finance layout.
 
@@ -9,7 +9,7 @@ documents above need, takes XML as a string instead of a browser `File`, and ret
 ## Use
 
 ```ts
-import { renderInvoice, renderUpo } from 'krbase-ksef-generator'
+import { renderInvoice, renderUpo } from '@krbase/ksef-generator'
 
 const invoicePdf = await renderInvoice(invoiceXml, {
 	ksefNumber: '5555555555-20250808-9231003CA67B-BE',
@@ -22,7 +22,7 @@ const upoPdf = await renderUpo(upoXml)
 package has no runtime dependencies. It runs on Node and Bun.
 
 ```bash
-bun add krbase-ksef-generator
+bun add @krbase/ksef-generator
 ```
 
 On recent Node versions the first import logs one `localStorage is not available` warning. It comes from a browser

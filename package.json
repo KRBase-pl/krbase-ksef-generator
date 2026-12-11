@@ -1,8 +1,11 @@
 {
-	"name": "krbase-ksef-generator",
+	"name": "@krbase/ksef-generator",
 	"version": "1.1.48",
 	"description": "Server-side PDF rendering of KSeF FA(3) invoices and UPO, trimmed from CIRFMF/ksef-pdf-generator",
 	"license": "MIT",
+	"publishConfig": {
+		"access": "public"
+	},
 	"homepage": "https://krbase.pl",
 	"repository": {
 		"type": "git",

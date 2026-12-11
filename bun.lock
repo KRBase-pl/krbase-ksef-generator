@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "krbase-ksef-generator",
+      "name": "@krbase/ksef-generator",
       "devDependencies": {
         "@types/bun": "latest",
         "@types/pdfmake": "^0.3.2",
